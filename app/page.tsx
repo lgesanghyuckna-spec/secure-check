@@ -1,5 +1,5 @@
-import { ComponentExample } from "@/components/component-example";
+import { SecureCheckForm } from "@/components/secure-check-form";
 
 export default function Page() {
-return <ComponentExample />;
+  return <SecureCheckForm />;
 }
