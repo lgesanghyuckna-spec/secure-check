@@ -8,9 +8,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 npm run dev      # Start dev server at http://localhost:3000
 npm run build    # Production build
 npm run lint     # Run ESLint
+./node_modules/.bin/jest           # Run tests (Jest 29 + React Testing Library)
+./node_modules/.bin/jest --watch   # Watch mode
+./node_modules/.bin/jest --coverage  # With coverage report
 ```
 
-No test runner is configured.
+> **주의**: `bun run test` 대신 `./node_modules/.bin/jest`를 직접 사용한다.
+> bun snap sandbox 환경에서 jest-runtime 호환성 문제가 있다.
+
+테스트 파일은 `__tests__/` 디렉토리에 위치하며, 파일명 패턴은 `*.test.ts(x)`.
 
 ## Architecture
 
